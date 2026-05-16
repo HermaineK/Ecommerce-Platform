@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Store - YouthConnect</title>
+  <link rel="stylesheet" href="../assets/css/create_store.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="store-header">
+    <button class="back-btn" onclick="history.back()">←</button>
+    <h1>Create Store</h1>
+  </header>
+
+  <!-- Store Creation Form -->
+  <main class="store-container">
+    <div class="store-profile">
+      <div class="profile-frame">
+        <img id="previewImage" src="../assets/img/default-store.png" alt="Store Logo Preview">
+      </div>
+      <label for="storeLogo" class="upload-label">Upload Store Logo</label>
+      <input type="file" id="storeLogo" accept="image/*" onchange="previewLogo(event)">
+    </div>
+
+    <form class="store-form" action="../create_store.php" method="POST" enctype="multipart/form-data">
+      <div class="input-group">
+        <label for="storeName">Shop Name</label>
+        <input type="text" id="storeName" name="store_name" placeholder="Enter your shop name" required>
+      </div>
+
+      <div class="input-group">
+        <label for="storeDesc">Description</label>
+        <textarea id="storeDesc" name="description" placeholder="Tell us about your shop..." rows="4" required></textarea>
+      </div>
+
+      <div class="input-group">
+        <label for="businessType">Business Type</label>
+        <select id="businessType" name="business_type" required>
+          <option value="">Select type</option>
+          <option value="Products">Products</option>
+          <option value="Services">Services</option>
+          <option value="Both">Both</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+    <label for="businessField">Business Field</label>
+    <input type="text" id="businessField" name="business_field" placeholder="E.g., Technology, Fashion, Art" required>
+  </div>
+
+      <button type="submit" class="create-btn">Create Store</button>
+    </form>
+  </main>
+
+  <!-- Bottom Navigation -->
+  <nav class="bottom-nav">
+    <a href="../home.php" class="nav-item">🏠<br>Home</a>
+    <a href="../learn.html" class="nav-item">📘<br>Resources</a>
+    <a href="../wishlist.html" class="nav-item">❤️<br>Favourites</a>
+    <a href="../cart.html" class="nav-item">🛒<br>Get</a>
+    <a href="../profile.html" class="nav-item">👤<br>Profile</a>
+  </nav>
+
+  <script src="../assets/js/create_store.js"></script>
+</body>
+</html>

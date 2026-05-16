@@ -1,0 +1,159 @@
+/* General */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #fff;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header */
+.store-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: sticky;
+  top: 0;
+  background-color: #fbbc05;
+  padding: 12px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+  z-index: 10;
+}
+
+.store-header h1 {
+  font-size: 1.3rem;
+  color: #111;
+}
+
+.back-btn {
+  position: absolute;
+  left: 15px;
+  background: none;
+  border: none;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+/* Store Container */
+.store-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 25px 15px 100px;
+}
+
+.store-profile {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.profile-frame {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #fbbc05;
+  overflow: hidden;
+  margin: 0 auto 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.upload-label {
+  background-color: #fbbc05;
+  color: black;
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#storeLogo {
+  display: none;
+}
+
+/* Form */
+.store-form {
+  width: 90%;
+  max-width: 400px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.input-group label {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.input-group input,
+.input-group textarea,
+.input-group select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.input-group input:focus,
+.input-group textarea:focus,
+.input-group select:focus {
+  border-color: #fbbc05;
+}
+
+/* Button */
+.create-btn {
+  width: 100%;
+  background-color: #fbbc05;
+  color: black;
+  padding: 12px;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.2s;
+}
+
+.create-btn:hover {
+  background-color: #e4a904;
+}
+
+/* Bottom Navigation */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #fbbc05;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px 0;
+  border-top: 1px solid #ccc;
+  z-index: 50;
+}
+
+.nav-item {
+  text-align: center;
+  font-size: 0.9rem;
+  text-decoration: none;
+  color: black;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .profile-frame {
+    width: 100px;
+    height: 100px;
+  }
+}

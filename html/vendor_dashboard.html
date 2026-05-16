@@ -1,0 +1,38 @@
+<section class="vendor-dashboard">
+    <h1>Vendor Dashboard</h1>
+
+    <div class="store-info">
+        <h2 id="storeName">Store Name</h2>
+        <p id="storeDesc">Store description here.</p>
+        <img src="" alt="Store Logo" id="storeLogo">
+    </div>
+
+    <section class="add-product">
+        <h2>Add Product</h2>
+        <form id="addProductForm" enctype="multipart/form-data">
+            <label>Name:</label>
+            <input type="text" name="name" required>
+            <label>Description:</label>
+            <textarea name="description" required></textarea>
+            <label>Price:</label>
+            <input type="number" name="price" step="0.01" required>
+            <label>Image:</label>
+            <input type="file" name="image" accept="image/*">
+            <button type="submit" class="btn primary">Add Product</button>
+        </form>
+    </section>
+
+    <section class="vendor-products">
+        <h2>Your Products</h2>
+        <div id="vendorProducts">
+            <p>No products yet.</p>
+        </div>
+    </section>
+
+    <section class="vendor-orders">
+        <h2>Your Orders</h2>
+        <div id="vendorOrders">
+            <p>No orders yet.</p>
+        </div>
+    </section>
+</section>

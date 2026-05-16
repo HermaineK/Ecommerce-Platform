@@ -1,0 +1,27 @@
+<section class="store-container">
+  <h2>Edit Your Store</h2>
+  <?php if(!empty($error)) echo "<p class='error'>{$error}</p>"; ?>
+  <form method="POST" action="edit_store.php" enctype="multipart/form-data" class="store-form">
+    <input type="text" name="store_name" placeholder="Store Name" value="<?php echo htmlspecialchars($vendor['store_name']); ?>" required>
+    <textarea name="description" placeholder="Describe your store" rows="4" required><?php echo htmlspecialchars($vendor['description']); ?></textarea>
+
+    <div class="current-assets">
+      <div>
+        <p>Current Logo</p>
+        <img src="../uploads/stores/<?php echo htmlspecialchars($vendor['logo']); ?>" alt="logo" class="store-thumb">
+      </div>
+      <div>
+        <p>Current Banner</p>
+        <img src="../uploads/stores/<?php echo htmlspecialchars($vendor['banner']); ?>" alt="banner" class="store-thumb">
+      </div>
+    </div>
+
+    <label>Upload new logo (optional)</label>
+    <input type="file" name="logo" accept="image/*">
+
+    <label>Upload new banner (optional)</label>
+    <input type="file" name="banner" accept="image/*">
+
+    <button type="submit" class="btn primary">Save Changes</button>
+  </form>
+</section>

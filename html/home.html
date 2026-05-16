@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouthConnect | Home</title>
+  <link rel="stylesheet" href="../assets/css/home.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="top-header">
+    <div class="left">
+      <span class="sidebar-icon" id="sidebarToggle">☰</span>
+      <input type="text" placeholder="Search products or services..." id="searchBar">
+    </div>
+    <div class="right">
+      <button onclick="location.href='create_store.php'" class="store-btn">Store</button>
+      <div class="categories-dropdown">
+        <span>Categories ▼</span>
+        <ul class="categories-menu">
+          <li>Tech</li>
+          <li>Books</li>
+          <li>Fashion</li>
+          <li>Art</li>
+          <li>Sports</li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <button class="close-btn" id="closeSidebar">✖</button>
+    <ul>
+      <li><a href="home.php">Home</a></li>
+      <li><a href="learn.php">Resources & Learning</a></li>
+      <li><a href="wishlist.php">Favourites</a></li>
+      <li><a href="cart.php">Get / Buy History</a></li>
+      <li><a href="profile.php">Profile</a></li>
+    </ul>
+  </aside>
+
+  <!-- Main content -->
+  <main>
+    <section class="featured-products">
+  <h2>Featured Interests</h2>
+  <div class="product-scroll">
+    <div class="product-card">
+      <img src="assets/images/product1.jpg" alt="Product 1">
+      <p>Product 1</p>
+    </div>
+    <div class="product-card">
+      <img src="assets/images/product2.jpg" alt="Product 2">
+      <p>Product 2</p>
+    </div>
+    <div class="product-card">
+      <img src="assets/images/product3.jpg" alt="Product 3">
+      <p>Product 3</p>
+    </div>
+    <div class="product-card">
+      <img src="assets/images/product4.jpg" alt="Product 4">
+      <p>Product 4</p>
+    </div>
+    <div class="product-card">
+      <img src="assets/images/product5.jpg" alt="Product 5">
+      <p>Product 5</p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Bottom Navigation -->
+  <nav class="bottom-nav">
+    <a href="home.php"><img src="../assets/img/icons/home.png" alt="Home"></a>
+    <a href="learn.php"><img src="../assets/img/icons/resources.png" alt="Resources"></a>
+    <a href="wishlist.php"><img src="../assets/img/icons/favourites.png" alt="Favourites"></a>
+    <a href="cart.php"><img src="../assets/img/icons/cart.png" alt="Get"></a>
+    <a href="profile.php"><img src="../assets/img/icons/profile.png" alt="Profile"></a>
+  </nav>
+
+  <script src="../assets/js/home.js"></script>
+</body>
+</html>

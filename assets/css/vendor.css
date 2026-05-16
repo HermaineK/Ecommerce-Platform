@@ -1,0 +1,58 @@
+.vendor-container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 10px;
+}
+
+/* Sales Report */
+.sales-report {
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Orders Table */
+.orders-summary table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.orders-summary th, .orders-summary td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.orders-summary th {
+  background-color: #fbbc05;
+  color: black;
+}
+
+/* Top Products */
+.top-products .product-cards {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.top-products .product-card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 10px;
+  width: 150px;
+  text-align: center;
+}
+
+.top-products img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 5px;
+}
+
+/* Reuse sidebar, header, bottom-nav styles from home.css for consistency */
+

@@ -1,0 +1,81 @@
+/* Wishlist Page Product Display Styling */
+
+/* Product section container */
+.featured-products {
+  padding: 20px;
+}
+
+/* Make the scroll container take more space */
+.product-scroll {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 10px 0;
+}
+
+.product-scroll::-webkit-scrollbar {
+  height: 10px;
+}
+
+.product-scroll::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+  border-radius: 5px;
+}
+
+/* Product cards — made much larger to fill most of the screen */
+.product-card {
+  flex: 0 0 80%; /* Take most of the width of the screen */
+  max-width: 600px;
+  height: 70vh; /* Covers most of the vertical page */
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  padding: 15px;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: scale(1.02);
+}
+
+/* Product image — make it big and centred */
+.product-card img {
+  width: 100%;
+  height: 80%;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+/* Product name styling */
+.product-card p {
+  margin-top: 10px;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .product-card {
+    flex: 0 0 90%;
+    height: 65vh;
+  }
+
+  .product-card p {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-card {
+    flex: 0 0 95%;
+    height: 60vh;
+  }
+
+  .product-card p {
+    font-size: 1.1rem;
+  }
+}
+

@@ -1,0 +1,178 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #FBBC05;
+  color: #000;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* 🔝 Top bar */
+.top-bar {
+  position: absolute;
+  top: 1rem;
+  right: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  z-index: 1000;
+}
+
+.lang-select select {
+  border-radius: 8px;
+  padding: 0.4rem 0.8rem;
+  font-weight: 500;
+  background: #fff;
+  border: 1px solid #ccc;
+}
+
+.mode-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.toggle-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* Switch styling */
+.switch {
+  position: relative;
+  width: 50px;
+  height: 25px;
+}
+
+.switch input {
+  display: none;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  background: #ccc;
+  border-radius: 25px;
+  top: 0; left: 0;
+  right: 0; bottom: 0;
+  transition: 0.3s;
+}
+
+.slider:before {
+  content: "";
+  position: absolute;
+  height: 18px;
+  width: 18px;
+  left: 3.5px;
+  bottom: 3.5px;
+  background: #fff;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+input:checked + .slider {
+  background: #000;
+}
+
+input:checked + .slider:before {
+  transform: translateX(25px);
+}
+
+/* Layout */
+.welcome-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  text-align: center;
+}
+
+/* Hero Section */
+.hero-content {
+  margin-bottom: 2rem;
+}
+
+.logo {
+  width: 110px;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.tagline {
+  font-size: 1rem;
+  margin-bottom: 2rem;
+  color: #444;
+}
+
+/* Action Box */
+.welcome-box {
+  background: #fff;
+  padding: 2rem 3rem;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  padding: 0.85rem 2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn.black {
+  background: #000;
+  color: #fff;
+}
+
+.btn.white {
+  background: #000;
+  color: #fff;
+  
+}
+
+.btn:hover {
+  transform: scale(1.03);
+}
+
+/* 📍 Footer */
+.footer {
+  position: absolute;
+  bottom: 1rem;
+  width: 100%;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+/* 🌙 Dark Mode */
+body.dark {
+  background: #121212;
+  color: #fff;
+}
+
+body.dark .welcome-box {
+  background: #1e1e1e;
+}
+
+body.dark .tagline {
+  color: #ccc;
+}
+
+body.dark .btn.white {
+  background: #fff;
+  color: #000;
+}

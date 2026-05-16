@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resources & Learning - YouthConnect</title>
+  <link rel="stylesheet" href="../assets/css/learn.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="learn-header">
+    <button class="sidebar-btn" onclick="toggleSidebar()">☰</button>
+    <h1>Resources</h1>
+  </header>
+
+  <!-- Sidebar -->
+  <aside id="sidebar" class="sidebar">
+    <button class="close-btn" onclick="toggleSidebar()">✖</button>
+    <div class="language-selector">
+      <label for="language">Language:</label>
+      <select id="language">
+        <option value="en">English</option>
+        <option value="af">Afrikaans</option>
+        <option value="de">German</option>
+      </select>
+    </div>
+  </aside>
+
+  <!-- Content -->
+  <main class="learn-container">
+    <section class="resource-section">
+      <h2>Featured Resources</h2>
+      <div class="resource-scroll">
+        <div class="resource-card">Resource 1</div>
+        <div class="resource-card">Resource 2</div>
+        <div class="resource-card">Resource 3</div>
+        <div class="resource-card">Resource 4</div>
+      </div>
+    </section>
+
+    <section class="resource-section">
+      <h2>Popular Categories</h2>
+      <div class="resource-scroll">
+        <div class="resource-card">Tech</div>
+        <div class="resource-card">Books</div>
+        <div class="resource-card">Fashion</div>
+        <div class="resource-card">Art</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bottom Navigation -->
+  <nav class="bottom-nav">
+    <a href="../home.php" class="nav-item">🏠<br>Home</a>
+    <a href="../learn.php" class="nav-item">📘<br>Resources</a>
+    <a href="../wishlist.php" class="nav-item">❤️<br>Favourites</a>
+    <a href="../cart.php" class="nav-item">🛒<br>Get</a>
+    <a href="../profile.php" class="nav-item">👤<br>Profile</a>
+  </nav>
+
+  <script src="../assets/js/learn.js"></script>
+</body>
+</html>
